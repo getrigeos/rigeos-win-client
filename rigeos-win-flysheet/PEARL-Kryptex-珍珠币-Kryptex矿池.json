@@ -1,0 +1,26 @@
+{
+  "name": "PRL · Kryptex",
+  "coin": "PRL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://prl.kryptex.network:8048",
+        "stratum+ssl://prl-hk.kryptex.network:8048",
+        "stratum+ssl://prl-eu.kryptex.network:8048"
+      ],
+      "miner_config": {
+        "miner": "pfminer",
+        "software_version": "2.4.3.1",
+        "install_url": "https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.3.1/pfminer-rigeos-win-2.4.3.1.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "windows_download_urls": "[\"https://ghfast.top/https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.3.1/pfminer-rigeos-win-2.4.3.1.zip\"]",
+        "template": "%WAL%",
+        "url": "stratum+ssl://prl.kryptex.network:8048",
+        "pass": "x"
+      }
+    }
+  ]
+}
