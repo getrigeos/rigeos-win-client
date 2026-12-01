@@ -4,9 +4,9 @@
 
 | 文件 | 币种 | 矿池 | 矿工 |
 | --- | --- | --- | --- |
-| [PEARL-Peryn-珍珠币-Peryn矿池.json](PEARL-Peryn-珍珠币-Peryn矿池.json) | PEARL（PRL） | [Peryn](https://peryn.ai/mine) | pfminer |
-| [PEARL-PearlFortune-珍珠币-PearlFortune矿池.json](PEARL-PearlFortune-珍珠币-PearlFortune矿池.json) | PEARL（PRL） | [Pearl Fortune](https://pearlfortune.org/) | pfminer |
-| [PEARL-Kryptex-珍珠币-Kryptex矿池.json](PEARL-Kryptex-珍珠币-Kryptex矿池.json) | PEARL（PRL） | [Kryptex](https://pool.kryptex.com/) | pfminer |
+| [PEARL-Peryn-珍珠币-Peryn矿池.json](PEARL-Peryn-珍珠币-Peryn矿池.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer |
+| [PEARL-PearlFortune-珍珠币-PearlFortune矿池.json](PEARL-PearlFortune-珍珠币-PearlFortune矿池.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) | pfminer |
+| [PEARL-Kryptex-珍珠币-Kryptex矿池.json](PEARL-Kryptex-珍珠币-Kryptex矿池.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer |
 
 ## 使用
 
@@ -15,4 +15,4 @@
 3. 选择钱包，或点“新建钱包”填写收款地址，然后点“导入”。
 4. 选中导入的飞行表，点“应用到本机”。
 
-Worker 名默认使用矿机名。需要 RigeOS Win Client 0.1.32 或更高版本。
+Worker 名默认使用矿机名。需要 RigeOS Win Client 0.1.33 或更高版本。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（PEARL）的钱包。
