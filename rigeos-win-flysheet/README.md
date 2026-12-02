@@ -1,12 +1,12 @@
 # rigeos-win-flysheet
 
-每个 JSON 是一个可粘贴的飞行表，不含钱包，矿池均为 TLS 连接。
+每个 JSON 是一个可粘贴的飞行表，不含钱包，矿池均为各矿池官方的 TLS 端点。文件名与飞行表名称一致：币种.矿工.矿池.win.矿工版本号。
 
 | 文件 | 币种 | 矿池 | 矿工 |
 | --- | --- | --- | --- |
-| [PEARL-Peryn-珍珠币-Peryn矿池.json](PEARL-Peryn-珍珠币-Peryn矿池.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer |
-| [PEARL-PearlFortune-珍珠币-PearlFortune矿池.json](PEARL-PearlFortune-珍珠币-PearlFortune矿池.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) | pfminer |
-| [PEARL-Kryptex-珍珠币-Kryptex矿池.json](PEARL-Kryptex-珍珠币-Kryptex矿池.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer |
+| [PRL.pfminer.peryn.win.2.4.3.json](PRL.pfminer.peryn.win.2.4.3.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.3 |
+| [PRL.pfminer.pearlfortune.win.2.4.3.json](PRL.pfminer.pearlfortune.win.2.4.3.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) | pfminer 2.4.3 |
+| [PRL.pfminer.kryptex.win.2.4.3.json](PRL.pfminer.kryptex.win.2.4.3.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.3 |
 
 ## 使用
 
