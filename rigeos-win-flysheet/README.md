@@ -15,4 +15,4 @@
 3. 选择钱包，或点“新建钱包”填写收款地址，然后点“导入”。
 4. 选中导入的飞行表，点“应用到本机”。
 
-Worker 名默认使用矿机名。需要 RigeOS Win Client 0.1.33 或更高版本。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（PEARL）的钱包。
+矿工为 [pearl-miner](https://github.com/pearlfortune/pearl-miner/releases/latest) 官方发布的 Windows 包，原样下载运行。Worker 名默认使用矿机名。需要 RigeOS Win Client 0.1.34 或更高版本。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（PEARL）的钱包。
