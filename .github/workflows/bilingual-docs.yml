@@ -1,0 +1,29 @@
+name: bilingual-docs
+
+# Every README and release note: the whole English text first, the whole Chinese text below it.
+on:
+  push:
+    paths: ['**/README*.md', '.github/**']
+  pull_request:
+    paths: ['**/README*.md', '.github/**']
+  release:
+    types: [published, edited]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: README files
+        if: github.event_name != 'release'
+        run: python .github/scripts/bilingual_check.py $(git ls-files '*README*.md')
+      - name: Release note
+        if: github.event_name == 'release'
+        env:
+          BODY: ${{ github.event.release.body }}
+        run: |
+          printf '%s\n' "$BODY" > release-note.md
+          python .github/scripts/bilingual_check.py release-note.md
