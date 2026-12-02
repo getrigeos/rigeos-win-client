@@ -11,11 +11,10 @@
       "miner_config": {
         "miner": "pfminer",
         "software_version": "2.4.3",
-        "install_url": "https://github.com/pearlfortune/pearl-miner/releases/download/v2.4.3/miner-windows-v2.4.3.zip",
+        "install_url": "https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.3/pfminer-rigeos-win-2.4.3.zip",
         "cuda": true,
         "cpu": false,
         "opencl": false,
-        "windows_download_urls": "[\"https://ghfast.top/https://github.com/pearlfortune/pearl-miner/releases/download/v2.4.3/miner-windows-v2.4.3.zip\"]",
         "template": "%WAL%",
         "url": "stratum+ssl://global.pearlfortune.org:443",
         "pass": "x"

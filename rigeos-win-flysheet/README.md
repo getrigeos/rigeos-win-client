@@ -15,7 +15,7 @@ Each JSON file is a paste-ready flight sheet without a wallet. Every pool is the
 3. Pick a wallet, or click “New wallet” and enter your payout address, then click “Import”.
 4. Select the imported sheet and click “Apply to this rig”.
 
-The miner is the official Windows package published by [pearl-miner](https://github.com/pearlfortune/pearl-miner/releases/latest), downloaded and run unmodified. The worker name defaults to the rig name. Requires RigeOS Win Client 0.1.34 or later. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (PEARL).
+The miner is [pfminer-rigeos-win](https://github.com/getrigeos/pfminer-rigeos-win-release/releases/latest): the official [pearl-miner](https://github.com/pearlfortune/pearl-miner) release, unmodified, wrapped with RigeOS R-scripts. RigeOS Win Client runs only such wrapped packages; its installer already carries the current one, so these sheets start mining without a download. The worker name defaults to the rig name. Requires RigeOS Win Client 0.1.37 or later. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (PEARL). To package another miner, see [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk).
 
 ---
 
@@ -36,4 +36,4 @@ The miner is the official Windows package published by [pearl-miner](https://git
 3. 选择钱包，或点“新建钱包”填写收款地址，然后点“导入”。
 4. 选中导入的飞行表，点“应用到本机”。
 
-矿工为 [pearl-miner](https://github.com/pearlfortune/pearl-miner/releases/latest) 官方发布的 Windows 包，原样下载运行。Worker 名默认使用矿机名。需要 RigeOS Win Client 0.1.34 或更高版本。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（PEARL）的钱包。
+矿工为 [pfminer-rigeos-win](https://github.com/getrigeos/pfminer-rigeos-win-release/releases/latest)：[pearl-miner](https://github.com/pearlfortune/pearl-miner) 官方发布的矿工原样不改，加 RigeOS R-脚本封装。RigeOS Win Client 只运行这种封装包；安装包已预置当前版本，使用这些飞行表开挖无需下载。Worker 名默认使用矿机名。需要 RigeOS Win Client 0.1.37 或更高版本。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（PEARL）的钱包。封装其他矿工请参考 [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk)。
