@@ -14,7 +14,7 @@ Download `RigeOS-Win-Client-Setup-<version>.exe` from [Releases](https://github.
 
 ## Flight sheets
 
-Each JSON file in [rigeos-win-flysheet](rigeos-win-flysheet) is a flight sheet you can paste directly.
+Flight sheets are organized by coin under [rigeos-win-flysheet](rigeos-win-flysheet); open a coin folder and paste any JSON directly.
 
 ---
 
@@ -34,4 +34,4 @@ Windows 版 RigeOS 挖矿客户端。
 
 ### 飞行表
 
-[rigeos-win-flysheet](rigeos-win-flysheet) 中每个 JSON 文件是一个飞行表，可直接粘贴使用。
+[rigeos-win-flysheet](rigeos-win-flysheet) 按币种分子文件夹存放飞行表，进入对应币种目录即可直接复制 JSON 粘贴使用。
