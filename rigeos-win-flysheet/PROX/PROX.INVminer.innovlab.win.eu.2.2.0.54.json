@@ -1,14 +1,13 @@
 {
-  "name": "QUAN.INVminer.innovlab.win.2.2.0.54",
-  "coin": "QUAN",
+  "name": "PROX.INVminer.innovlab.win.eu.2.2.0.54",
+  "coin": "PROX",
   "items": [
     {
       "miner": "custom",
       "pool_urls": [
-        "stratum+ssl://fast-hk1.innovlab.cc:23543",
-        "stratum+ssl://fast-hk2.innovlab.cc:23543",
-        "stratum+ssl://eu2.innovlab.cc:17601",
-        "stratum+ssl://eu.innovlab.cc:17601"
+        "stratum+ssl://fast1-ru.innovlab.cc:19701",
+        "stratum+ssl://fast2-ru.innovlab.cc:19701",
+        "stratum+ssl://eu3.innovlab.cc:19701"
       ],
       "miner_config": {
         "miner": "INVminer",
@@ -18,7 +17,7 @@
         "cpu": false,
         "opencl": false,
         "template": "%WAL%.%WORKER_NAME%",
-        "url": "stratum+ssl://fast-hk1.innovlab.cc:23543",
+        "url": "stratum+ssl://fast1-ru.innovlab.cc:19701",
         "pass": "x"
       }
     }

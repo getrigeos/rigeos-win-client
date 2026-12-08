@@ -1,15 +1,13 @@
 {
-  "name": "NOID.INVminer.innovlab.win.2.2.0.54",
-  "coin": "NOID",
+  "name": "NEB.INVminer.innovlab.win.hk.2.2.0.54",
+  "coin": "NEB",
   "items": [
     {
       "miner": "custom",
       "pool_urls": [
-        "stratum+ssl://hk.innovlab.cc:19601",
-        "stratum+ssl://stratum.innovlab.cc:19601",
-        "stratum+ssl://eu3.innovlab.cc:19601",
-        "stratum+ssl://hk3.innovlab.cc:19601",
-        "stratum+ssl://us3.innovlab.cc:19601"
+        "stratum+ssl://fast-hk1.innovlab.cc:4370",
+        "stratum+ssl://fast-hk2.innovlab.cc:4370",
+        "stratum+ssl://hk.innovlab.cc:4370"
       ],
       "miner_config": {
         "miner": "INVminer",
@@ -19,7 +17,7 @@
         "cpu": false,
         "opencl": false,
         "template": "%WAL%.%WORKER_NAME%",
-        "url": "stratum+ssl://hk.innovlab.cc:19601",
+        "url": "stratum+ssl://fast-hk1.innovlab.cc:4370",
         "pass": "x"
       }
     }
