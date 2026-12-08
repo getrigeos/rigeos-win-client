@@ -7,11 +7,11 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.3.json](PRL/PRL.pfminer.peryn.win.2.4.3.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.3 |
 | [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.3.json](PRL/PRL.pfminer.pearlfortune.win.2.4.3.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) | pfminer 2.4.3 |
 | [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.3.json](PRL/PRL.pfminer.kryptex.win.2.4.3.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.3 |
-| [PROX](PROX) | [PROX.INVminer.innovlab.win.2.2.0.53.json](PROX/PROX.INVminer.innovlab.win.2.2.0.53.json) | PROX | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
-| [NEB](NEB) | [NEB.INVminer.innovlab.win.2.2.0.53.json](NEB/NEB.INVminer.innovlab.win.2.2.0.53.json) | NEB | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
-| [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.2.2.0.53.json](QUAN/QUAN.INVminer.innovlab.win.2.2.0.53.json) | QUAN | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
-| [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.2.0.53.json](QUAN/QUAN.INVminer.kryptex.win.2.2.0.53.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | INVminer 2.2.0.53 |
-| [NOID](NOID) | [NOID.INVminer.innovlab.win.2.2.0.53.json](NOID/NOID.INVminer.innovlab.win.2.2.0.53.json) | NOID | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
+| [PROX](PROX) | [PROX.INVminer.innovlab.win.2.2.0.54.json](PROX/PROX.INVminer.innovlab.win.2.2.0.54.json) | PROX | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
+| [NEB](NEB) | [NEB.INVminer.innovlab.win.2.2.0.54.json](NEB/NEB.INVminer.innovlab.win.2.2.0.54.json) | NEB | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
+| [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.2.2.0.54.json](QUAN/QUAN.INVminer.innovlab.win.2.2.0.54.json) | QUAN | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
+| [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.2.0.54.json](QUAN/QUAN.INVminer.kryptex.win.2.2.0.54.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | INVminer 2.2.0.54 |
+| [NOID](NOID) | [NOID.INVminer.innovlab.win.2.2.0.54.json](NOID/NOID.INVminer.innovlab.win.2.2.0.54.json) | NOID | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
 
 ## Usage
 
@@ -38,11 +38,11 @@ The worker name defaults to the rig name. You can also paste a sheet on the Rige
 | [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.3.json](PRL/PRL.pfminer.peryn.win.2.4.3.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.3 |
 | [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.3.json](PRL/PRL.pfminer.pearlfortune.win.2.4.3.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) | pfminer 2.4.3 |
 | [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.3.json](PRL/PRL.pfminer.kryptex.win.2.4.3.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.3 |
-| [PROX](PROX) | [PROX.INVminer.innovlab.win.2.2.0.53.json](PROX/PROX.INVminer.innovlab.win.2.2.0.53.json) | PROX | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
-| [NEB](NEB) | [NEB.INVminer.innovlab.win.2.2.0.53.json](NEB/NEB.INVminer.innovlab.win.2.2.0.53.json) | NEB | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
-| [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.2.2.0.53.json](QUAN/QUAN.INVminer.innovlab.win.2.2.0.53.json) | QUAN | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
-| [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.2.0.53.json](QUAN/QUAN.INVminer.kryptex.win.2.2.0.53.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | INVminer 2.2.0.53 |
-| [NOID](NOID) | [NOID.INVminer.innovlab.win.2.2.0.53.json](NOID/NOID.INVminer.innovlab.win.2.2.0.53.json) | NOID | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.53 |
+| [PROX](PROX) | [PROX.INVminer.innovlab.win.2.2.0.54.json](PROX/PROX.INVminer.innovlab.win.2.2.0.54.json) | PROX | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
+| [NEB](NEB) | [NEB.INVminer.innovlab.win.2.2.0.54.json](NEB/NEB.INVminer.innovlab.win.2.2.0.54.json) | NEB | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
+| [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.2.2.0.54.json](QUAN/QUAN.INVminer.innovlab.win.2.2.0.54.json) | QUAN | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
+| [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.2.0.54.json](QUAN/QUAN.INVminer.kryptex.win.2.2.0.54.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | INVminer 2.2.0.54 |
+| [NOID](NOID) | [NOID.INVminer.innovlab.win.2.2.0.54.json](NOID/NOID.INVminer.innovlab.win.2.2.0.54.json) | NOID | [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.54 |
 
 ### 使用
 
