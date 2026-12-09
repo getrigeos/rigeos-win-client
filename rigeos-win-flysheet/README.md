@@ -4,9 +4,9 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 
 | Folder | File | Coin | Region / Pool | Miner |
 | --- | --- | --- | --- | --- |
-| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.5.json](PRL/PRL.pfminer.peryn.win.2.4.5.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.5 |
-| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.5.json](PRL/PRL.pfminer.pearlfortune.win.2.4.5.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) (0% fee) | pfminer 2.4.5 |
-| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.5.json](PRL/PRL.pfminer.kryptex.win.2.4.5.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.5 |
+| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.6.json](PRL/PRL.pfminer.peryn.win.2.4.6.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.6 |
+| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.6.json](PRL/PRL.pfminer.pearlfortune.win.2.4.6.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) (0% fee) | pfminer 2.4.6 |
+| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.6.json](PRL/PRL.pfminer.kryptex.win.2.4.6.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.6 |
 | [PRL](PRL) | [PRL.onezerominer.kryptex.win.1.8.7.json](PRL/PRL.onezerominer.kryptex.win.1.8.7.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | onezerominer 1.8.7 |
 | [PRL](PRL) | [PRL.onezerominer.peryn.win.1.8.7.json](PRL/PRL.onezerominer.peryn.win.1.8.7.json) | PEARL | [Peryn](https://peryn.ai/mine) | onezerominer 1.8.7 |
 | [PRL](PRL) | [PRL.SRBMiner-Multi.kryptex.win.3.9.3.json](PRL/PRL.SRBMiner-Multi.kryptex.win.3.9.3.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | SRBMiner-Multi 3.9.3 |
@@ -25,8 +25,8 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [NEB](NEB) | [NEB.PeakMiner.innovlab.win.eu.2.22.5.json](NEB/NEB.PeakMiner.innovlab.win.eu.2.22.5.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5 |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4.json) | NEB | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
-| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.5.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.5.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/) (0% Miner Fee, `stratum+ssl-login://`) | pfminer 2.4.5 |
-| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.5.json](QUAN/QUAN.pfminer.kryptex.win.2.4.5.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | pfminer 2.4.5 |
+| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.6.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.6.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/) (0% Miner Fee, `stratum+ssl-login://`) | pfminer 2.4.6 |
+| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.6.json](QUAN/QUAN.pfminer.kryptex.win.2.4.6.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | pfminer 2.4.6 |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.2.0.55.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.2.0.55.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.eu.2.2.0.55.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.2.0.55.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
 | [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.2.0.55.json](QUAN/QUAN.INVminer.kryptex.win.2.2.0.55.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | INVminer 2.2.0.55 |
@@ -77,9 +77,9 @@ The worker name defaults to the rig name. You can also paste a sheet on the Rige
 
 | 目录 | 文件 | 币种 | 区域 / 矿池 | 矿工 |
 | --- | --- | --- | --- | --- |
-| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.5.json](PRL/PRL.pfminer.peryn.win.2.4.5.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.5 |
-| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.5.json](PRL/PRL.pfminer.pearlfortune.win.2.4.5.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/)（0% 抽水） | pfminer 2.4.5 |
-| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.5.json](PRL/PRL.pfminer.kryptex.win.2.4.5.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.5 |
+| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.6.json](PRL/PRL.pfminer.peryn.win.2.4.6.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.6 |
+| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.6.json](PRL/PRL.pfminer.pearlfortune.win.2.4.6.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/)（0% 抽水） | pfminer 2.4.6 |
+| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.6.json](PRL/PRL.pfminer.kryptex.win.2.4.6.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.6 |
 | [PRL](PRL) | [PRL.onezerominer.kryptex.win.1.8.7.json](PRL/PRL.onezerominer.kryptex.win.1.8.7.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | onezerominer 1.8.7 |
 | [PRL](PRL) | [PRL.onezerominer.peryn.win.1.8.7.json](PRL/PRL.onezerominer.peryn.win.1.8.7.json) | PEARL | [Peryn](https://peryn.ai/mine) | onezerominer 1.8.7 |
 | [PRL](PRL) | [PRL.SRBMiner-Multi.kryptex.win.3.9.3.json](PRL/PRL.SRBMiner-Multi.kryptex.win.3.9.3.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | SRBMiner-Multi 3.9.3 |
@@ -98,8 +98,8 @@ The worker name defaults to the rig name. You can also paste a sheet on the Rige
 | [NEB](NEB) | [NEB.PeakMiner.innovlab.win.eu.2.22.5.json](NEB/NEB.PeakMiner.innovlab.win.eu.2.22.5.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5 |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4.json) | NEB | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
-| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.5.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.5.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/)（PF 池免费 0% 抽水，`stratum+ssl-login://`） | pfminer 2.4.5 |
-| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.5.json](QUAN/QUAN.pfminer.kryptex.win.2.4.5.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | pfminer 2.4.5 |
+| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.6.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.6.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/)（PF 池免费 0% 抽水，`stratum+ssl-login://`） | pfminer 2.4.6 |
+| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.6.json](QUAN/QUAN.pfminer.kryptex.win.2.4.6.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | pfminer 2.4.6 |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.2.0.55.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.2.0.55.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.eu.2.2.0.55.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.2.0.55.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
 | [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.2.0.55.json](QUAN/QUAN.INVminer.kryptex.win.2.2.0.55.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | INVminer 2.2.0.55 |
