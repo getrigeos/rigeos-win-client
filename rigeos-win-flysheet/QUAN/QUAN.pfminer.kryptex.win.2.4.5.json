@@ -1,0 +1,25 @@
+{
+  "name": "QUAN.pfminer.kryptex.win.2.4.5",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://qtc.kryptex.network:8049",
+        "stratum+ssl://qtc-hk.kryptex.network:8049",
+        "stratum+ssl://qtc-eu.kryptex.network:8049"
+      ],
+      "miner_config": {
+        "miner": "pfminer",
+        "software_version": "2.4.5",
+        "install_url": "https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.5/pfminer-rigeos-win-2.4.5.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "template": "%WAL%",
+        "url": "stratum+ssl://qtc.kryptex.network:8049",
+        "pass": "x"
+      }
+    }
+  ]
+}
