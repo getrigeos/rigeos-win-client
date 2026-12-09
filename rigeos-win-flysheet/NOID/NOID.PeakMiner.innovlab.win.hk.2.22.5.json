@@ -1,0 +1,25 @@
+{
+  "name": "NOID.PeakMiner.innovlab.win.hk.2.22.5",
+  "coin": "NOID",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://hk.innovlab.cc:19601",
+        "stratum+ssl://hk2.innovlab.cc:19601",
+        "stratum+ssl://hk3.innovlab.cc:19601"
+      ],
+      "miner_config": {
+        "miner": "PeakMiner",
+        "software_version": "2.22.5",
+        "install_url": "https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/download/v2.22.5/PeakMiner-rigeos-win-2.22.5.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://hk.innovlab.cc:19601",
+        "pass": "x"
+      }
+    }
+  ]
+}

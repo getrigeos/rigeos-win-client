@@ -1,0 +1,25 @@
+{
+  "name": "QUAN.SRBMiner-Multi.kryptex.win.3.9.3",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://qtc.kryptex.network:8049",
+        "stratum+ssl://qtc-hk.kryptex.network:8049",
+        "stratum+ssl://qtc-eu.kryptex.network:8049"
+      ],
+      "miner_config": {
+        "miner": "SRBMiner-Multi",
+        "software_version": "3.9.3",
+        "install_url": "https://github.com/getrigeos/SRBMiner-Multi-rigeos-win-release/releases/download/v3.9.3/SRBMiner-Multi-rigeos-win-3.9.3.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://qtc.kryptex.network:8049",
+        "pass": "x"
+      }
+    }
+  ]
+}

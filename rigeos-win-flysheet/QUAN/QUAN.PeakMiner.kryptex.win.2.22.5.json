@@ -1,0 +1,25 @@
+{
+  "name": "QUAN.PeakMiner.kryptex.win.2.22.5",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://qtc.kryptex.network:8049",
+        "stratum+ssl://qtc-hk.kryptex.network:8049",
+        "stratum+ssl://qtc-eu.kryptex.network:8049"
+      ],
+      "miner_config": {
+        "miner": "PeakMiner",
+        "software_version": "2.22.5",
+        "install_url": "https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/download/v2.22.5/PeakMiner-rigeos-win-2.22.5.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://qtc.kryptex.network:8049",
+        "pass": "x"
+      }
+    }
+  ]
+}
