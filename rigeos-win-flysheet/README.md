@@ -1,6 +1,6 @@
 # rigeos-win-flysheet
 
-Flight sheets are organized into subfolders by coin. Each JSON file is a paste-ready flight sheet without a wallet. Every pool is the pool operator's own official TLS endpoint. InnovLab Pool flight sheets are separated into **HK (Asia)** and **EU (Europe)**, with **low-latency `fast-*` endpoints first and DDoS-protected endpoints as failover**.
+Flight sheets are organized into subfolders by coin. Each JSON file is a paste-ready flight sheet without a wallet. Every pool is the pool operator's own official TLS endpoint with multiple failover hostnames configured in `pool_urls`. InnovLab Pool flight sheets are separated into **HK (Asia)** and **EU (Europe)**, with **low-latency `fast-*` endpoints first and DDoS-protected endpoints as failover**.
 
 | Folder | File | Coin | Region / Pool | Miner |
 | --- | --- | --- | --- | --- |
@@ -13,12 +13,18 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [PRL](PRL) | [PRL.SRBMiner-Multi.peryn.win.3.9.3.json](PRL/PRL.SRBMiner-Multi.peryn.win.3.9.3.json) | PEARL | [Peryn](https://peryn.ai/mine) | SRBMiner-Multi 3.9.3 |
 | [PRL](PRL) | [PRL.PeakMiner.kryptex.win.2.22.5.json](PRL/PRL.PeakMiner.kryptex.win.2.22.5.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | PeakMiner 2.22.5 |
 | [PRL](PRL) | [PRL.PeakMiner.peryn.win.2.22.5.json](PRL/PRL.PeakMiner.peryn.win.2.22.5.json) | PEARL | [Peryn](https://peryn.ai/mine) | PeakMiner 2.22.5 |
+| [PRL](PRL) | [PRL.ForgeMiner.kryptex.win.2.1.4.json](PRL/PRL.ForgeMiner.kryptex.win.2.1.4.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | ForgeMiner 2.1.4 |
+| [PRL](PRL) | [PRL.ForgeMiner.peryn.win.2.1.4.json](PRL/PRL.ForgeMiner.peryn.win.2.1.4.json) | PEARL | [Peryn](https://peryn.ai/mine) | ForgeMiner 2.1.4 |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.hk.2.2.0.55.json](PROX/PROX.INVminer.innovlab.win.hk.2.2.0.55.json) | PROX | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.eu.2.2.0.55.json](PROX/PROX.INVminer.innovlab.win.eu.2.2.0.55.json) | PROX | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.hk.2.1.4.json](PROX/PROX.ForgeMiner.innovlab.win.hk.2.1.4.json) | PROX | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.eu.2.1.4.json](PROX/PROX.ForgeMiner.innovlab.win.eu.2.1.4.json) | PROX | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.hk.2.2.0.55.json](NEB/NEB.INVminer.innovlab.win.hk.2.2.0.55.json) | NEB | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.eu.2.2.0.55.json](NEB/NEB.INVminer.innovlab.win.eu.2.2.0.55.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
 | [NEB](NEB) | [NEB.PeakMiner.innovlab.win.hk.2.22.5.json](NEB/NEB.PeakMiner.innovlab.win.hk.2.22.5.json) | NEB | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5 |
 | [NEB](NEB) | [NEB.PeakMiner.innovlab.win.eu.2.22.5.json](NEB/NEB.PeakMiner.innovlab.win.eu.2.22.5.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5 |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4.json) | NEB | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
 | [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.5.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.5.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/) (0% Miner Fee, `stratum+ssl-login://`) | pfminer 2.4.5 |
 | [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.5.json](QUAN/QUAN.pfminer.kryptex.win.2.4.5.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | pfminer 2.4.5 |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.2.0.55.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.2.0.55.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | INVminer 2.2.0.55 |
@@ -33,12 +39,17 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.hk.2.22.5.json](QUAN/QUAN.PeakMiner.innovlab.win.hk.2.22.5.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5 |
 | [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.eu.2.22.5.json](QUAN/QUAN.PeakMiner.innovlab.win.eu.2.22.5.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5 |
 | [QUAN](QUAN) | [QUAN.PeakMiner.kryptex.win.2.22.5.json](QUAN/QUAN.PeakMiner.kryptex.win.2.22.5.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | PeakMiner 2.22.5 |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.hk.2.1.4.json](QUAN/QUAN.ForgeMiner.innovlab.win.hk.2.1.4.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.eu.2.1.4.json](QUAN/QUAN.ForgeMiner.innovlab.win.eu.2.1.4.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4 |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.kryptex.win.2.1.4.json](QUAN/QUAN.ForgeMiner.kryptex.win.2.1.4.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | ForgeMiner 2.1.4 |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.hk.2.2.0.55.json](NOID/NOID.INVminer.innovlab.win.hk.2.2.0.55.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.55 |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.eu.2.2.0.55.json](NOID/NOID.INVminer.innovlab.win.eu.2.2.0.55.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.55 |
 | [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3.json](NOID/NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | SRBMiner-Multi 3.9.3 |
 | [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3.json](NOID/NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | SRBMiner-Multi 3.9.3 |
 | [NOID](NOID) | [NOID.PeakMiner.innovlab.win.hk.2.22.5.json](NOID/NOID.PeakMiner.innovlab.win.hk.2.22.5.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | PeakMiner 2.22.5 |
 | [NOID](NOID) | [NOID.PeakMiner.innovlab.win.eu.2.22.5.json](NOID/NOID.PeakMiner.innovlab.win.eu.2.22.5.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | PeakMiner 2.22.5 |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.hk.2.1.4.json](NOID/NOID.ForgeMiner.innovlab.win.hk.2.1.4.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | ForgeMiner 2.1.4 |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.eu.2.1.4.json](NOID/NOID.ForgeMiner.innovlab.win.eu.2.1.4.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | ForgeMiner 2.1.4 |
 
 ## Usage
 
@@ -54,6 +65,7 @@ RigeOS Win Client runs only wrapped miner packages built with RigeOS R-scripts:
 - **onezerominer** ([onezerominer-rigeos-win](https://github.com/getrigeos/onezerominer-rigeos-win-release/releases/latest)): the official [OneZeroMiner](https://github.com/OneZeroMiner/onezerominer/releases) Windows release, unmodified, wrapped with RigeOS R-scripts. Supports `PEARL` (`PRL`), `QUAN`, `NOID`, and other algorithms, with full extra-argument passthrough.
 - **SRBMiner-Multi** ([SRBMiner-Multi-rigeos-win](https://github.com/getrigeos/SRBMiner-Multi-rigeos-win-release/releases/latest)): the official [SRBMiner-Multi](https://github.com/doktor83/SRBMiner-Multi/releases) Windows release, unmodified, wrapped with RigeOS R-scripts. Supports `PEARL` (`PRL`), `QUAN`, `NOID`, and many GPU/CPU algorithms, with automatic TLS pool translation and full extra-argument passthrough.
 - **PeakMiner** ([PeakMiner-rigeos-win](https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/latest)): the official [PeakMiner](https://github.com/peakminer/peakminer/releases) Windows release, unmodified, wrapped with RigeOS R-scripts. Supports `PEARL` (`PRL`), `NEB`, `QUAN`, `NOID`, and more, with full extra-argument passthrough.
+- **ForgeMiner** ([ForgeMiner-rigeos-win](https://github.com/getrigeos/ForgeMiner-rigeos-win-release/releases/latest)): the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows release (`forge.exe` + `neb-datasets.bin`), unmodified, wrapped with RigeOS R-scripts. Supports `PROX`, `QUAN`, `PEARL` (`PRL`), `NEB`, `NOID`, and more, with native comma-separated SSL failover and full extra-argument passthrough.
 
 The worker name defaults to the rig name. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (`PEARL`, `PROX`, `NEB`, `QUAN`, or `NOID`). To package another miner, see [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk).
 
@@ -61,7 +73,7 @@ The worker name defaults to the rig name. You can also paste a sheet on the Rige
 
 ## 中文说明
 
-飞行表按币种分目录存放。每个 JSON 是一个可粘贴的飞行表，不含钱包，矿池均为各矿池官方的 TLS 端点。InnovLab 矿池按区域分为 **HK（亚洲）** 与 **EU（欧洲/俄区）**，并按 **`fast` 节点在前、高防节点在后** 排序。
+飞行表按币种分目录存放。每个 JSON 是一个可粘贴的飞行表，不含钱包，矿池均为各矿池官方的 TLS 端点，并在 `pool_urls` 中配置了多个备用域名实现自动故障切换。InnovLab 矿池按区域分为 **HK（亚洲）** 与 **EU（欧洲/俄区）**，并按 **`fast` 节点在前、高防节点在后** 排序。
 
 | 目录 | 文件 | 币种 | 区域 / 矿池 | 矿工 |
 | --- | --- | --- | --- | --- |
@@ -74,12 +86,18 @@ The worker name defaults to the rig name. You can also paste a sheet on the Rige
 | [PRL](PRL) | [PRL.SRBMiner-Multi.peryn.win.3.9.3.json](PRL/PRL.SRBMiner-Multi.peryn.win.3.9.3.json) | PEARL | [Peryn](https://peryn.ai/mine) | SRBMiner-Multi 3.9.3 |
 | [PRL](PRL) | [PRL.PeakMiner.kryptex.win.2.22.5.json](PRL/PRL.PeakMiner.kryptex.win.2.22.5.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | PeakMiner 2.22.5 |
 | [PRL](PRL) | [PRL.PeakMiner.peryn.win.2.22.5.json](PRL/PRL.PeakMiner.peryn.win.2.22.5.json) | PEARL | [Peryn](https://peryn.ai/mine) | PeakMiner 2.22.5 |
+| [PRL](PRL) | [PRL.ForgeMiner.kryptex.win.2.1.4.json](PRL/PRL.ForgeMiner.kryptex.win.2.1.4.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | ForgeMiner 2.1.4 |
+| [PRL](PRL) | [PRL.ForgeMiner.peryn.win.2.1.4.json](PRL/PRL.ForgeMiner.peryn.win.2.1.4.json) | PEARL | [Peryn](https://peryn.ai/mine) | ForgeMiner 2.1.4 |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.hk.2.2.0.55.json](PROX/PROX.INVminer.innovlab.win.hk.2.2.0.55.json) | PROX | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.eu.2.2.0.55.json](PROX/PROX.INVminer.innovlab.win.eu.2.2.0.55.json) | PROX | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.hk.2.1.4.json](PROX/PROX.ForgeMiner.innovlab.win.hk.2.1.4.json) | PROX | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.eu.2.1.4.json](PROX/PROX.ForgeMiner.innovlab.win.eu.2.1.4.json) | PROX | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.hk.2.2.0.55.json](NEB/NEB.INVminer.innovlab.win.hk.2.2.0.55.json) | NEB | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.eu.2.2.0.55.json](NEB/NEB.INVminer.innovlab.win.eu.2.2.0.55.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
 | [NEB](NEB) | [NEB.PeakMiner.innovlab.win.hk.2.22.5.json](NEB/NEB.PeakMiner.innovlab.win.hk.2.22.5.json) | NEB | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5 |
 | [NEB](NEB) | [NEB.PeakMiner.innovlab.win.eu.2.22.5.json](NEB/NEB.PeakMiner.innovlab.win.eu.2.22.5.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5 |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4.json) | NEB | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
 | [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.5.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.5.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/)（PF 池免费 0% 抽水，`stratum+ssl-login://`） | pfminer 2.4.5 |
 | [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.5.json](QUAN/QUAN.pfminer.kryptex.win.2.4.5.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | pfminer 2.4.5 |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.2.0.55.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.2.0.55.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | INVminer 2.2.0.55 |
@@ -94,12 +112,17 @@ The worker name defaults to the rig name. You can also paste a sheet on the Rige
 | [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.hk.2.22.5.json](QUAN/QUAN.PeakMiner.innovlab.win.hk.2.22.5.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5 |
 | [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.eu.2.22.5.json](QUAN/QUAN.PeakMiner.innovlab.win.eu.2.22.5.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5 |
 | [QUAN](QUAN) | [QUAN.PeakMiner.kryptex.win.2.22.5.json](QUAN/QUAN.PeakMiner.kryptex.win.2.22.5.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | PeakMiner 2.22.5 |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.hk.2.1.4.json](QUAN/QUAN.ForgeMiner.innovlab.win.hk.2.1.4.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.eu.2.1.4.json](QUAN/QUAN.ForgeMiner.innovlab.win.eu.2.1.4.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4 |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.kryptex.win.2.1.4.json](QUAN/QUAN.ForgeMiner.kryptex.win.2.1.4.json) | QUAN | [Kryptex](https://pool.kryptex.com/) | ForgeMiner 2.1.4 |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.hk.2.2.0.55.json](NOID/NOID.INVminer.innovlab.win.hk.2.2.0.55.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.55 |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.eu.2.2.0.55.json](NOID/NOID.INVminer.innovlab.win.eu.2.2.0.55.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | INVminer 2.2.0.55 |
 | [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3.json](NOID/NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | SRBMiner-Multi 3.9.3 |
 | [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3.json](NOID/NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | SRBMiner-Multi 3.9.3 |
 | [NOID](NOID) | [NOID.PeakMiner.innovlab.win.hk.2.22.5.json](NOID/NOID.PeakMiner.innovlab.win.hk.2.22.5.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | PeakMiner 2.22.5 |
 | [NOID](NOID) | [NOID.PeakMiner.innovlab.win.eu.2.22.5.json](NOID/NOID.PeakMiner.innovlab.win.eu.2.22.5.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | PeakMiner 2.22.5 |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.hk.2.1.4.json](NOID/NOID.ForgeMiner.innovlab.win.hk.2.1.4.json) | NOID | HK · [InnovLab](https://innovlab.cc/) | ForgeMiner 2.1.4 |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.eu.2.1.4.json](NOID/NOID.ForgeMiner.innovlab.win.eu.2.1.4.json) | NOID | EU · [InnovLab](https://innovlab.cc/) | ForgeMiner 2.1.4 |
 
 ### 使用
 
@@ -115,5 +138,6 @@ RigeOS Win Client 只运行带 RigeOS R-脚本的矿工封装包：
 - **onezerominer**（[onezerominer-rigeos-win](https://github.com/getrigeos/onezerominer-rigeos-win-release/releases/latest)）：[OneZeroMiner](https://github.com/OneZeroMiner/onezerominer/releases) 官方 Windows 发布包原样不改，加 RigeOS R-脚本封装。支持 `PEARL`（`PRL`）、`QUAN`、`NOID` 等算法，完整透传附加参数。
 - **SRBMiner-Multi**（[SRBMiner-Multi-rigeos-win](https://github.com/getrigeos/SRBMiner-Multi-rigeos-win-release/releases/latest)）：[SRBMiner-Multi](https://github.com/doktor83/SRBMiner-Multi/releases) 官方 Windows 发布包原样不改，加 RigeOS R-脚本封装。支持 `PEARL`（`PRL`）、`QUAN`、`NOID` 及多种 GPU/CPU 算法，自动处理 SSL 矿池参数并完整透传附加参数。
 - **PeakMiner**（[PeakMiner-rigeos-win](https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/latest)）：[PeakMiner](https://github.com/peakminer/peakminer/releases) 官方 Windows 发布包原样不改，加 RigeOS R-脚本封装。支持 `PEARL`（`PRL`）、`NEB`、`QUAN`、`NOID` 等币种，完整透传附加参数。
+- **ForgeMiner**（[ForgeMiner-rigeos-win](https://github.com/getrigeos/ForgeMiner-rigeos-win-release/releases/latest)）：[ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) 官方 Windows 发布包（`forge.exe` + `neb-datasets.bin`）原样不改，加 RigeOS R-脚本封装。支持 `PROX`、`QUAN`、`PEARL`（`PRL`）、`NEB`、`NOID` 等币种，原生支持多域名逗号分隔 SSL 故障切换，完整透传附加参数。
 
 Worker 名默认使用矿机名。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（`PEARL`、`PROX`、`NEB`、`QUAN` 或 `NOID`）的钱包。封装其他矿工请参考 [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk)。
