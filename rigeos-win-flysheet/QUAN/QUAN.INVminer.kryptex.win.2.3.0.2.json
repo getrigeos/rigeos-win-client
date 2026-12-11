@@ -1,5 +1,5 @@
 {
-  "name": "QUAN.SRBMiner-Multi.kryptex.win.3.9.3",
+  "name": "QUAN.INVminer.kryptex.win.2.3.0.2",
   "coin": "QUAN",
   "items": [
     {
@@ -10,9 +10,9 @@
         "stratum+ssl://qtc-eu.kryptex.network:8049"
       ],
       "miner_config": {
-        "miner": "SRBMiner-Multi",
-        "software_version": "3.9.3",
-        "install_url": "https://github.com/getrigeos/SRBMiner-Multi-rigeos-win-release/releases/download/v3.9.3/SRBMiner-Multi-rigeos-win-3.9.3.zip",
+        "miner": "INVminer",
+        "software_version": "2.3.0.2",
+        "install_url": "https://github.com/getrigeos/INVminer-rigeos-win-release/releases/download/v2.3.0.2/INVminer-rigeos-win-2.3.0.2.zip",
         "cuda": true,
         "cpu": false,
         "opencl": false,
