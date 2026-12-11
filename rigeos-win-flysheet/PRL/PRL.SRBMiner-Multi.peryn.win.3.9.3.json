@@ -1,0 +1,25 @@
+{
+  "name": "PRL.SRBMiner-Multi.peryn.win.3.9.3",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://pool.peryn.ai:3443",
+        "stratum+ssl://hk.pool.peryn.ai:3443",
+        "stratum+ssl://us.pool.peryn.ai:3443"
+      ],
+      "miner_config": {
+        "miner": "SRBMiner-Multi",
+        "software_version": "3.9.3",
+        "install_url": "https://github.com/getrigeos/SRBMiner-Multi-rigeos-win-release/releases/download/v3.9.3/SRBMiner-Multi-rigeos-win-3.9.3.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://pool.peryn.ai:3443",
+        "pass": "x"
+      }
+    }
+  ]
+}

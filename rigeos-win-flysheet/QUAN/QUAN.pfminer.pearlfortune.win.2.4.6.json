@@ -1,0 +1,23 @@
+{
+  "name": "QUAN.pfminer.pearlfortune.win.2.4.6",
+  "coin": "QUAN",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl-login://quantus.pearlfortune.org:7000"
+      ],
+      "miner_config": {
+        "miner": "pfminer",
+        "software_version": "2.4.6",
+        "install_url": "https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.6/pfminer-rigeos-win-2.4.6.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "template": "%WAL%",
+        "url": "stratum+ssl-login://quantus.pearlfortune.org:7000",
+        "pass": "x"
+      }
+    }
+  ]
+}
