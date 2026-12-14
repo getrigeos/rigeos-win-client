@@ -16,6 +16,7 @@
         "cuda": true,
         "cpu": false,
         "opencl": false,
+        "algo": "quantus",
         "template": "%WAL%",
         "url": "stratum+ssl://qtc.kryptex.network:8049",
         "pass": "x"

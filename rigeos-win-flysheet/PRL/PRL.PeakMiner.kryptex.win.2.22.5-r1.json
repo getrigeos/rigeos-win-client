@@ -1,0 +1,26 @@
+{
+  "name": "PRL.PeakMiner.kryptex.win.2.22.5-r1",
+  "coin": "PEARL",
+  "items": [
+    {
+      "miner": "custom",
+      "pool_urls": [
+        "stratum+ssl://prl.kryptex.network:8048",
+        "stratum+ssl://prl-hk.kryptex.network:8048",
+        "stratum+ssl://prl-eu.kryptex.network:8048"
+      ],
+      "miner_config": {
+        "miner": "PeakMiner",
+        "software_version": "2.22.5-r1",
+        "install_url": "https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/download/v2.22.5-r1/PeakMiner-rigeos-win-2.22.5-r1.zip",
+        "cuda": true,
+        "cpu": false,
+        "opencl": false,
+        "algo": "pearl",
+        "template": "%WAL%.%WORKER_NAME%",
+        "url": "stratum+ssl://prl.kryptex.network:8048",
+        "pass": "x"
+      }
+    }
+  ]
+}

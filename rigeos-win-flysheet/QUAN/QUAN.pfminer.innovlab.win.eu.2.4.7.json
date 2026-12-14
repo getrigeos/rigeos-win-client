@@ -16,6 +16,7 @@
         "cuda": true,
         "cpu": false,
         "opencl": false,
+        "algo": "quantus",
         "template": "%WAL%",
         "url": "stratum+ssl://fast1-ru.innovpool.com:23543",
         "pass": "x"

@@ -16,6 +16,8 @@ Download `RigeOS-Win-Client-Setup-<version>.exe` from [Releases](https://github.
 
 Flight sheets are organized by coin under [rigeos-win-flysheet](rigeos-win-flysheet); open a coin folder and paste any JSON directly.
 
+Every sheet writes its mining parameters explicitly: `algo` is the miner's own algorithm name, and any parameter the client or the R-scripts used to add silently is written in `user_config`, so what you paste is exactly what runs.
+
 ---
 
 ## 中文说明
@@ -35,3 +37,5 @@ Windows 版 RigeOS 挖矿客户端。
 ### 飞行表
 
 [rigeos-win-flysheet](rigeos-win-flysheet) 按币种分子文件夹存放飞行表，进入对应币种目录即可直接复制 JSON 粘贴使用。
+
+每张表都写明业务参数：`algo` 是矿工自己的算法名，以前由客户端或 R-脚本暗中补上的参数写在 `user_config` 里，粘贴的内容就是实际运行的参数。

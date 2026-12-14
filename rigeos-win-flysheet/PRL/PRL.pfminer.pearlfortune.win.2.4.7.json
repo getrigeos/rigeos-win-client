@@ -15,6 +15,7 @@
         "cuda": true,
         "cpu": false,
         "opencl": false,
+        "algo": "pearlhash",
         "template": "%WAL%",
         "url": "stratum+ssl://global.pearlfortune.org:443",
         "pass": "x"
