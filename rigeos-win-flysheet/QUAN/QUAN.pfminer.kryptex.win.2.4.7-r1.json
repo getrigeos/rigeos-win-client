@@ -17,7 +17,7 @@
         "cpu": false,
         "opencl": false,
         "algo": "quantus",
-        "template": "%WAL%",
+        "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl://qtc.kryptex.network:8049",
         "pass": "x"
       }

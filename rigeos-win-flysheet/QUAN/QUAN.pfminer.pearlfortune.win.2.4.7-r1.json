@@ -15,7 +15,7 @@
         "cpu": false,
         "opencl": false,
         "algo": "quantus",
-        "template": "%WAL%",
+        "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl-login://quantus.pearlfortune.org:7000",
         "pass": "x"
       }

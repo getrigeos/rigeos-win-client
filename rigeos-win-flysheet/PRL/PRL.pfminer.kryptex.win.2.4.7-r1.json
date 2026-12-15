@@ -17,7 +17,7 @@
         "cpu": false,
         "opencl": false,
         "algo": "pearlhash",
-        "template": "%WAL%",
+        "template": "%WAL%.%WORKER_NAME%",
         "url": "stratum+ssl://prl.kryptex.network:8048",
         "pass": "x"
       }

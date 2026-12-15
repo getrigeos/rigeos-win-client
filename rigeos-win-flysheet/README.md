@@ -73,7 +73,7 @@ RigeOS Win Client runs only wrapped miner packages built with RigeOS R-scripts:
 - **PeakMiner** ([PeakMiner-rigeos-win](https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/latest)): the official [PeakMiner](https://github.com/peakminer/peakminer/releases) Windows release, unmodified, wrapped with RigeOS R-scripts. Supports `PEARL` (`PRL`), `NEB`, `QUAN`, `NOID`, and more, with full extra-argument passthrough.
 - **ForgeMiner** ([ForgeMiner-rigeos-win](https://github.com/getrigeos/ForgeMiner-rigeos-win-release/releases/latest)): the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows release (`forge.exe` + `neb-datasets.bin`), unmodified, wrapped with RigeOS R-scripts. Supports `PROX`, `QUAN`, `PEARL` (`PRL`), `NEB`, `NOID`, and more, with native comma-separated SSL failover and full extra-argument passthrough.
 
-The worker name defaults to the rig name. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (`PEARL`, `PROX`, `NEB`, `QUAN`, or `NOID`). To package another miner, see [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk).
+Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); RigeOS fills in the rig name. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (`PEARL`, `PROX`, `NEB`, `QUAN`, or `NOID`). To package another miner, see [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk).
 
 ---
 
@@ -152,4 +152,4 @@ RigeOS Win Client 只运行带 RigeOS R-脚本的矿工封装包：
 - **PeakMiner**（[PeakMiner-rigeos-win](https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/latest)）：[PeakMiner](https://github.com/peakminer/peakminer/releases) 官方 Windows 发布包原样不改，加 RigeOS R-脚本封装。支持 `PEARL`（`PRL`）、`NEB`、`QUAN`、`NOID` 等币种，完整透传附加参数。
 - **ForgeMiner**（[ForgeMiner-rigeos-win](https://github.com/getrigeos/ForgeMiner-rigeos-win-release/releases/latest)）：[ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) 官方 Windows 发布包（`forge.exe` + `neb-datasets.bin`）原样不改，加 RigeOS R-脚本封装。支持 `PROX`、`QUAN`、`PEARL`（`PRL`）、`NEB`、`NOID` 等币种，原生支持多域名逗号分隔 SSL 故障切换，完整透传附加参数。
 
-Worker 名默认使用矿机名。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（`PEARL`、`PROX`、`NEB`、`QUAN` 或 `NOID`）的钱包。封装其他矿工请参考 [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk)。
+每张表都在钱包模板里写明 worker（`%WAL%.%WORKER_NAME%`），由 RigeOS 填入矿机名。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（`PEARL`、`PROX`、`NEB`、`QUAN` 或 `NOID`）的钱包。封装其他矿工请参考 [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk)。
