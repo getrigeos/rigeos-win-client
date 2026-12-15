@@ -1,6 +1,6 @@
 # rigeos-win-flysheet
 
-Flight sheets are organized into subfolders by coin. Each JSON file is a paste-ready flight sheet without a wallet. Every pool is the pool operator's own official TLS endpoint with multiple failover hostnames configured in `pool_urls`. InnovLab Pool flight sheets are separated into **HK (Asia)** and **EU (Europe)**, with **low-latency `fast-*` endpoints first and DDoS-protected endpoints as failover**.
+Flight sheets are organized into subfolders by coin. Each JSON file is a paste-ready flight sheet without a wallet. Every pool is the pool operator's own official TLS endpoint with multiple failover hostnames configured in `pool_urls`. InnovPool (innovpool.com) flight sheets are separated into **HK (Asia)** and **EU (Europe)**, with **low-latency `fast-*` endpoints first and DDoS-protected endpoints as failover**.
 
 | Folder | File | Coin | Region / Pool | Miner | `algo` · `user_config` |
 | --- | --- | --- | --- | --- | --- |
@@ -17,14 +17,12 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [PRL](PRL) | [PRL.ForgeMiner.kryptex.win.2.1.4-r1.json](PRL/PRL.ForgeMiner.kryptex.win.2.1.4-r1.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | ForgeMiner 2.1.4-r1 | `pearlhash` |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.hk.2.3.0.5-r2.json](PROX/PROX.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | PROX | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `proxima` · `--coin proxima --pool-failover-mode primary` |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.eu.2.3.0.5-r2.json](PROX/PROX.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | PROX | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `proxima` · `--coin proxima --pool-failover-mode primary` |
-| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | PROX | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `prox` |
-| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | PROX | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `prox` |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | PROX | HK · [InnovPool](https://prox.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `prox` |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | PROX | EU · [InnovPool](https://prox.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `prox` |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.hk.2.3.0.5-r2.json](NEB/NEB.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | NEB | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `neb` · `--coin neb --pool-failover-mode primary` |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.eu.2.3.0.5-r2.json](NEB/NEB.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | NEB | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `neb` · `--coin neb --pool-failover-mode primary` |
-| [NEB](NEB) | [NEB.PeakMiner.innovlab.win.hk.2.22.5-r1.json](NEB/NEB.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | NEB | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `neb` |
-| [NEB](NEB) | [NEB.PeakMiner.innovlab.win.eu.2.22.5-r1.json](NEB/NEB.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `neb` |
-| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NEB | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `neb` |
-| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NEB | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `neb` |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NEB | HK · [InnovPool](https://neb.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `neb` |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NEB | EU · [InnovPool](https://neb.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `neb` |
 | [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.7-r1.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.7-r1.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/) (0% Miner Fee, `stratum+ssl-login://`) | pfminer 2.4.7-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.7-r1.json](QUAN/QUAN.pfminer.kryptex.win.2.4.7-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | pfminer 2.4.7-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json) | QUAN | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | pfminer 2.4.7-r1 | `quantus` |
@@ -33,25 +31,25 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.3.0.5-r2.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | QUAN | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.eu.2.3.0.5-r2.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | QUAN | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.onezerominer.kryptex.win.1.8.7-r1.json](QUAN/QUAN.onezerominer.kryptex.win.1.8.7-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | onezerominer 1.8.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | onezerominer 1.8.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | onezerominer 1.8.7-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | onezerominer 1.8.7-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | onezerominer 1.8.7-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.SRBMiner-Multi.kryptex.win.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.kryptex.win.3.9.3-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | SRBMiner-Multi 3.9.3-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.PeakMiner.kryptex.win.2.22.5-r1.json](QUAN/QUAN.PeakMiner.kryptex.win.2.22.5-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | PeakMiner 2.22.5-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.ForgeMiner.kryptex.win.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.kryptex.win.2.1.4-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | ForgeMiner 2.1.4-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `quantus` |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.hk.2.3.0.5-r2.json](NOID/NOID.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | NOID | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `noid` · `--coin noid --pool-failover-mode primary` |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.eu.2.3.0.5-r2.json](NOID/NOID.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | NOID | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `noid` · `--coin noid --pool-failover-mode primary` |
-| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | NOID | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `noid` |
-| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | NOID | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `noid` |
-| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | NOID | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `parano1d` |
-| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | NOID | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `parano1d` |
-| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NOID | HK · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `noid` |
-| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NOID | EU · [InnovLab](https://innovlab.cc/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `noid` |
+| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | NOID | HK · [InnovPool](https://noid.innovpool.com/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `noid` |
+| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | NOID | EU · [InnovPool](https://noid.innovpool.com/) (`fast` → DDoS) | SRBMiner-Multi 3.9.3-r1 | `noid` |
+| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | NOID | HK · [InnovPool](https://noid.innovpool.com/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `parano1d` |
+| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | NOID | EU · [InnovPool](https://noid.innovpool.com/) (`fast` → DDoS) | PeakMiner 2.22.5-r1 | `parano1d` |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NOID | HK · [InnovPool](https://noid.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `noid` |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NOID | EU · [InnovPool](https://noid.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `noid` |
 | [MCA](MCA) | [MCA.INVminer.innovlab.win.hk.2.3.0.5-r2.json](MCA/MCA.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | MCA | HK · [InnovPool](https://mca.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `mca` · `--coin mca` |
 | [MCA](MCA) | [MCA.INVminer.innovlab.win.eu.2.3.0.5-r2.json](MCA/MCA.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | MCA | EU · [InnovPool](https://mca.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.5-r2 | `mca` · `--coin mca` |
 
@@ -79,7 +77,7 @@ Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); Ri
 
 ## 中文说明
 
-飞行表按币种分目录存放。每个 JSON 是一个可粘贴的飞行表，不含钱包，矿池均为各矿池官方的 TLS 端点，并在 `pool_urls` 中配置了多个备用域名实现自动故障切换。InnovLab 矿池按区域分为 **HK（亚洲）** 与 **EU（欧洲/俄区）**，并按 **`fast` 节点在前、高防节点在后** 排序。
+飞行表按币种分目录存放。每个 JSON 是一个可粘贴的飞行表，不含钱包，矿池均为各矿池官方的 TLS 端点，并在 `pool_urls` 中配置了多个备用域名实现自动故障切换。InnovPool（innovpool.com）矿池按区域分为 **HK（亚洲）** 与 **EU（欧洲/俄区）**，并按 **`fast` 节点在前、高防节点在后** 排序。
 
 | 目录 | 文件 | 币种 | 区域 / 矿池 | 矿工 | `algo` · `user_config` |
 | --- | --- | --- | --- | --- | --- |
@@ -96,14 +94,12 @@ Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); Ri
 | [PRL](PRL) | [PRL.ForgeMiner.kryptex.win.2.1.4-r1.json](PRL/PRL.ForgeMiner.kryptex.win.2.1.4-r1.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | ForgeMiner 2.1.4-r1 | `pearlhash` |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.hk.2.3.0.5-r2.json](PROX/PROX.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | PROX | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `proxima` · `--coin proxima --pool-failover-mode primary` |
 | [PROX](PROX) | [PROX.INVminer.innovlab.win.eu.2.3.0.5-r2.json](PROX/PROX.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | PROX | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `proxima` · `--coin proxima --pool-failover-mode primary` |
-| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | PROX | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `prox` |
-| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | PROX | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `prox` |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | PROX | HK · [InnovPool](https://prox.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `prox` |
+| [PROX](PROX) | [PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](PROX/PROX.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | PROX | EU · [InnovPool](https://prox.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `prox` |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.hk.2.3.0.5-r2.json](NEB/NEB.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | NEB | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `neb` · `--coin neb --pool-failover-mode primary` |
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.eu.2.3.0.5-r2.json](NEB/NEB.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | NEB | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `neb` · `--coin neb --pool-failover-mode primary` |
-| [NEB](NEB) | [NEB.PeakMiner.innovlab.win.hk.2.22.5-r1.json](NEB/NEB.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | NEB | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `neb` |
-| [NEB](NEB) | [NEB.PeakMiner.innovlab.win.eu.2.22.5-r1.json](NEB/NEB.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `neb` |
-| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NEB | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `neb` |
-| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NEB | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `neb` |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NEB | HK · [InnovPool](https://neb.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `neb` |
+| [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NEB | EU · [InnovPool](https://neb.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `neb` |
 | [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.7-r1.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.7-r1.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/)（PF 池免费 0% 抽水，`stratum+ssl-login://`） | pfminer 2.4.7-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.7-r1.json](QUAN/QUAN.pfminer.kryptex.win.2.4.7-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | pfminer 2.4.7-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json) | QUAN | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | pfminer 2.4.7-r1 | `quantus` |
@@ -112,25 +108,25 @@ Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); Ri
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.3.0.5-r2.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | QUAN | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.eu.2.3.0.5-r2.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | QUAN | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.onezerominer.kryptex.win.1.8.7-r1.json](QUAN/QUAN.onezerominer.kryptex.win.1.8.7-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | onezerominer 1.8.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | onezerominer 1.8.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | onezerominer 1.8.7-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.hk.1.8.7-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | onezerominer 1.8.7-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json](QUAN/QUAN.onezerominer.innovlab.win.eu.1.8.7-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | onezerominer 1.8.7-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.SRBMiner-Multi.kryptex.win.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.kryptex.win.3.9.3-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | SRBMiner-Multi 3.9.3-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](QUAN/QUAN.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.PeakMiner.kryptex.win.2.22.5-r1.json](QUAN/QUAN.PeakMiner.kryptex.win.2.22.5-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | PeakMiner 2.22.5-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json](QUAN/QUAN.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `quantus` |
 | [QUAN](QUAN) | [QUAN.ForgeMiner.kryptex.win.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.kryptex.win.2.1.4-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | ForgeMiner 2.1.4-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | QUAN | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | QUAN | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | QUAN | HK · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](QUAN/QUAN.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | QUAN | EU · [InnovPool](https://quan.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `quantus` |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.hk.2.3.0.5-r2.json](NOID/NOID.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | NOID | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `noid` · `--coin noid --pool-failover-mode primary` |
 | [NOID](NOID) | [NOID.INVminer.innovlab.win.eu.2.3.0.5-r2.json](NOID/NOID.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | NOID | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `noid` · `--coin noid --pool-failover-mode primary` |
-| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | NOID | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `noid` |
-| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | NOID | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `noid` |
-| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | NOID | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `parano1d` |
-| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | NOID | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `parano1d` |
-| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NOID | HK · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `noid` |
-| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NOID | EU · [InnovLab](https://innovlab.cc/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `noid` |
+| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.hk.3.9.3-r1.json) | NOID | HK · [InnovPool](https://noid.innovpool.com/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `noid` |
+| [NOID](NOID) | [NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json](NOID/NOID.SRBMiner-Multi.innovlab.win.eu.3.9.3-r1.json) | NOID | EU · [InnovPool](https://noid.innovpool.com/)（`fast` → 高防） | SRBMiner-Multi 3.9.3-r1 | `noid` |
+| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.hk.2.22.5-r1.json) | NOID | HK · [InnovPool](https://noid.innovpool.com/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `parano1d` |
+| [NOID](NOID) | [NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json](NOID/NOID.PeakMiner.innovlab.win.eu.2.22.5-r1.json) | NOID | EU · [InnovPool](https://noid.innovpool.com/)（`fast` → 高防） | PeakMiner 2.22.5-r1 | `parano1d` |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NOID | HK · [InnovPool](https://noid.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `noid` |
+| [NOID](NOID) | [NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NOID/NOID.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NOID | EU · [InnovPool](https://noid.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `noid` |
 | [MCA](MCA) | [MCA.INVminer.innovlab.win.hk.2.3.0.5-r2.json](MCA/MCA.INVminer.innovlab.win.hk.2.3.0.5-r2.json) | MCA | HK · [InnovPool](https://mca.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `mca` · `--coin mca` |
 | [MCA](MCA) | [MCA.INVminer.innovlab.win.eu.2.3.0.5-r2.json](MCA/MCA.INVminer.innovlab.win.eu.2.3.0.5-r2.json) | MCA | EU · [InnovPool](https://mca.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.5-r2 | `mca` · `--coin mca` |
 

@@ -5,11 +5,9 @@
     {
       "miner": "custom",
       "pool_urls": [
-        "stratum+ssl://fast1-ru.innovlab.cc:23543",
-        "stratum+ssl://fast2-ru.innovlab.cc:23543",
-        "stratum+ssl://eu3.innovlab.cc:23543",
-        "stratum+ssl://eu2.innovlab.cc:17601",
-        "stratum+ssl://eu.innovlab.cc:17601"
+        "stratum+ssl://fast1-ru.innovpool.com:23543",
+        "stratum+ssl://fast2-ru.innovpool.com:23543",
+        "stratum+ssl://eu3.innovpool.com:23543"
       ],
       "miner_config": {
         "miner": "onezerominer",
@@ -20,7 +18,7 @@
         "opencl": false,
         "algo": "quantus",
         "template": "%WAL%.%WORKER_NAME%",
-        "url": "stratum+ssl://fast1-ru.innovlab.cc:23543",
+        "url": "stratum+ssl://fast1-ru.innovpool.com:23543",
         "pass": "x"
       }
     }

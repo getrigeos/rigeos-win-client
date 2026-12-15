@@ -5,9 +5,9 @@
     {
       "miner": "custom",
       "pool_urls": [
-        "stratum+ssl://fast-hk1.innovlab.cc:23543",
-        "stratum+ssl://fast-hk2.innovlab.cc:23543",
-        "stratum+ssl://hk.innovlab.cc:23543"
+        "stratum+ssl://fast-hk1.innovpool.com:23543",
+        "stratum+ssl://fast-hk2.innovpool.com:23543",
+        "stratum+ssl://hk.innovpool.com:23543"
       ],
       "miner_config": {
         "miner": "PeakMiner",
@@ -18,7 +18,7 @@
         "opencl": false,
         "algo": "quantus",
         "template": "%WAL%.%WORKER_NAME%",
-        "url": "stratum+ssl://fast-hk1.innovlab.cc:23543",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:23543",
         "pass": "x"
       }
     }

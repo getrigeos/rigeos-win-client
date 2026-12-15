@@ -5,9 +5,9 @@
     {
       "miner": "custom",
       "pool_urls": [
-        "stratum+ssl://fast-hk1.innovlab.cc:4370",
-        "stratum+ssl://fast-hk2.innovlab.cc:4370",
-        "stratum+ssl://hk.innovlab.cc:4370"
+        "stratum+ssl://fast-hk1.innovpool.com:4370",
+        "stratum+ssl://fast-hk2.innovpool.com:4370",
+        "stratum+ssl://hk.innovpool.com:4370"
       ],
       "miner_config": {
         "miner": "ForgeMiner",
@@ -18,7 +18,7 @@
         "opencl": false,
         "algo": "neb",
         "template": "%WAL%.%WORKER_NAME%",
-        "url": "stratum+ssl://fast-hk1.innovlab.cc:4370",
+        "url": "stratum+ssl://fast-hk1.innovpool.com:4370",
         "pass": "x"
       }
     }
