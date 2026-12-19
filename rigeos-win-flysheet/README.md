@@ -4,9 +4,10 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 
 | Folder | File | Coin | Region / Pool | Miner | `algo` · `user_config` |
 | --- | --- | --- | --- | --- | --- |
-| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.7-r1.json](PRL/PRL.pfminer.peryn.win.2.4.7-r1.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.7-r1 | `pearlhash` |
-| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.7-r1.json](PRL/PRL.pfminer.pearlfortune.win.2.4.7-r1.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) (0% fee) | pfminer 2.4.7-r1 | `pearlhash` |
-| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.7-r1.json](PRL/PRL.pfminer.kryptex.win.2.4.7-r1.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.7-r1 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.8.json](PRL/PRL.pfminer.peryn.win.2.4.8.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.8 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.8.json](PRL/PRL.pfminer.pearlfortune.win.2.4.8.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/) (0% fee) | pfminer 2.4.8 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.8.json](PRL/PRL.pfminer.kryptex.win.2.4.8.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.8 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.f2pool.win.2.4.8.json](PRL/PRL.pfminer.f2pool.win.2.4.8.json) | PEARL | [F2Pool](https://www.f2pool.com/coin/pearl) (TCP, enter F2Pool account name as wallet) | pfminer 2.4.8 | `pearlhash` |
 | [PRL](PRL) | [PRL.onezerominer.peryn.win.1.8.7-r1.json](PRL/PRL.onezerominer.peryn.win.1.8.7-r1.json) | PEARL | [Peryn](https://peryn.ai/mine) | onezerominer 1.8.7-r1 | `pearlhash` |
 | [PRL](PRL) | [PRL.onezerominer.kryptex.win.1.8.7-r1.json](PRL/PRL.onezerominer.kryptex.win.1.8.7-r1.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | onezerominer 1.8.7-r1 | `pearlhash` |
 | [PRL](PRL) | [PRL.SRBMiner-Multi.peryn.win.3.9.3-r1.json](PRL/PRL.SRBMiner-Multi.peryn.win.3.9.3-r1.json) | PEARL | [Peryn](https://peryn.ai/mine) | SRBMiner-Multi 3.9.3-r1 | `pearlhash` |
@@ -23,10 +24,10 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.eu.2.3.0.11.json](NEB/NEB.INVminer.innovlab.win.eu.2.3.0.11.json) | NEB | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `neb` · `--coin neb --pool-failover-mode primary` |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NEB | HK · [InnovPool](https://neb.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `neb` |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NEB | EU · [InnovPool](https://neb.innovpool.com/) (`fast` → DDoS) | ForgeMiner 2.1.4-r1 | `neb` |
-| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.7-r1.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.7-r1.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/) (0% Miner Fee, `stratum+ssl-login://`) | pfminer 2.4.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.7-r1.json](QUAN/QUAN.pfminer.kryptex.win.2.4.7-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | pfminer 2.4.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json) | QUAN | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | pfminer 2.4.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.eu.2.4.7-r1.json](QUAN/QUAN.pfminer.innovlab.win.eu.2.4.7-r1.json) | QUAN | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | pfminer 2.4.7-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.8.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.8.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/) (0% Miner Fee, `stratum+ssl-login://`) | pfminer 2.4.8 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.8.json](QUAN/QUAN.pfminer.kryptex.win.2.4.8.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | pfminer 2.4.8 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.hk.2.4.8.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.8.json) | QUAN | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | pfminer 2.4.8 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.eu.2.4.8.json](QUAN/QUAN.pfminer.innovlab.win.eu.2.4.8.json) | QUAN | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | pfminer 2.4.8 | `quantus` |
 | [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.3.0.11.json](QUAN/QUAN.INVminer.kryptex.win.2.3.0.11.json) | QUAN | [Kryptex](https://pool.kryptex.com/) (2% Miner Fee) | INVminer 2.3.0.11 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.3.0.11.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.3.0.11.json) | QUAN | HK · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.eu.2.3.0.11.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.3.0.11.json) | QUAN | EU · [InnovPool](https://innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `quan` · `--coin quan` |
@@ -54,6 +55,8 @@ Flight sheets are organized into subfolders by coin. Each JSON file is a paste-r
 | [MCA](MCA) | [MCA.INVminer.innovlab.win.eu.2.3.0.11.json](MCA/MCA.INVminer.innovlab.win.eu.2.3.0.11.json) | MCA | EU · [InnovPool](https://mca.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `mca` · `--coin mca` |
 | [Z0](Z0) | [Z0.INVminer.innovlab.win.hk.2.3.0.11.json](Z0/Z0.INVminer.innovlab.win.hk.2.3.0.11.json) | Z0 | HK · [InnovPool](https://z0.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `z0` · `--coin z0` |
 | [Z0](Z0) | [Z0.INVminer.innovlab.win.eu.2.3.0.11.json](Z0/Z0.INVminer.innovlab.win.eu.2.3.0.11.json) | Z0 | EU · [InnovPool](https://z0.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `z0` · `--coin z0` |
+| [TRAI](TRAI) | [TRAI.INVminer.innovlab.win.hk.2.3.0.11.json](TRAI/TRAI.INVminer.innovlab.win.hk.2.3.0.11.json) | TRAI | HK · [InnovPool](https://trai.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `trai` · `--coin trai` |
+| [TRAI](TRAI) | [TRAI.INVminer.innovlab.win.eu.2.3.0.11.json](TRAI/TRAI.INVminer.innovlab.win.eu.2.3.0.11.json) | TRAI | EU · [InnovPool](https://trai.innovpool.com/) (`fast` → DDoS) | INVminer 2.3.0.11 | `trai` · `--coin trai` |
 
 Every sheet states its mining parameters explicitly. `algo` is the miner's own algorithm name, and parameters that RigeOS Win Client or the R-scripts used to add silently are written in `user_config` (for example INVminer `--coin quan` and `--pool-failover-mode primary`, the same as the Linux flight sheets). When `user_config` sets a parameter the R-scripts would otherwise generate (coin or algorithm, pool, user, worker, password, devices, failover), the R-scripts no longer generate it, so each parameter appears once. RigeOS Win Client 0.1.68 and later shows the final parameters and where each one comes from before you apply a sheet; extra arguments follow Windows command-line rules, so backslashes in paths are kept.
 
@@ -73,7 +76,7 @@ RigeOS Win Client runs only wrapped miner packages built with RigeOS R-scripts:
 - **PeakMiner** ([PeakMiner-rigeos-win](https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/latest)): the official [PeakMiner](https://github.com/peakminer/peakminer/releases) Windows release, unmodified, wrapped with RigeOS R-scripts. Supports `PEARL` (`PRL`), `NEB`, `QUAN`, `NOID`, and more, with full extra-argument passthrough.
 - **ForgeMiner** ([ForgeMiner-rigeos-win](https://github.com/getrigeos/ForgeMiner-rigeos-win-release/releases/latest)): the official [ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) Windows release (`forge.exe` + `neb-datasets.bin`), unmodified, wrapped with RigeOS R-scripts. Supports `PROX`, `QUAN`, `PEARL` (`PRL`), `NEB`, `NOID`, and more, with native comma-separated SSL failover and full extra-argument passthrough.
 
-Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); RigeOS fills in the rig name. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (`PEARL`, `PROX`, `NEB`, `QUAN`, `NOID`, `MCA`, or `Z0`). To package another miner, see [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk).
+Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); RigeOS fills in the rig name. You can also paste a sheet on the RigeOS web flight sheets page with “Import from clipboard” and link a wallet of the same coin (`PEARL`, `PROX`, `NEB`, `QUAN`, `NOID`, `MCA`, `Z0`, or `TRAI`). To package another miner, see [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk).
 
 ---
 
@@ -83,9 +86,10 @@ Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); Ri
 
 | 目录 | 文件 | 币种 | 区域 / 矿池 | 矿工 | `algo` · `user_config` |
 | --- | --- | --- | --- | --- | --- |
-| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.7-r1.json](PRL/PRL.pfminer.peryn.win.2.4.7-r1.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.7-r1 | `pearlhash` |
-| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.7-r1.json](PRL/PRL.pfminer.pearlfortune.win.2.4.7-r1.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/)（0% 抽水） | pfminer 2.4.7-r1 | `pearlhash` |
-| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.7-r1.json](PRL/PRL.pfminer.kryptex.win.2.4.7-r1.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.7-r1 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.peryn.win.2.4.8.json](PRL/PRL.pfminer.peryn.win.2.4.8.json) | PEARL | [Peryn](https://peryn.ai/mine) | pfminer 2.4.8 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.pearlfortune.win.2.4.8.json](PRL/PRL.pfminer.pearlfortune.win.2.4.8.json) | PEARL | [Pearl Fortune](https://pearlfortune.org/)（0% 抽水） | pfminer 2.4.8 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.kryptex.win.2.4.8.json](PRL/PRL.pfminer.kryptex.win.2.4.8.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | pfminer 2.4.8 | `pearlhash` |
+| [PRL](PRL) | [PRL.pfminer.f2pool.win.2.4.8.json](PRL/PRL.pfminer.f2pool.win.2.4.8.json) | PEARL | [F2Pool](https://www.f2pool.com/coin/pearl)（TCP，钱包栏填写 F2Pool 账户名） | pfminer 2.4.8 | `pearlhash` |
 | [PRL](PRL) | [PRL.onezerominer.peryn.win.1.8.7-r1.json](PRL/PRL.onezerominer.peryn.win.1.8.7-r1.json) | PEARL | [Peryn](https://peryn.ai/mine) | onezerominer 1.8.7-r1 | `pearlhash` |
 | [PRL](PRL) | [PRL.onezerominer.kryptex.win.1.8.7-r1.json](PRL/PRL.onezerominer.kryptex.win.1.8.7-r1.json) | PEARL | [Kryptex](https://pool.kryptex.com/) | onezerominer 1.8.7-r1 | `pearlhash` |
 | [PRL](PRL) | [PRL.SRBMiner-Multi.peryn.win.3.9.3-r1.json](PRL/PRL.SRBMiner-Multi.peryn.win.3.9.3-r1.json) | PEARL | [Peryn](https://peryn.ai/mine) | SRBMiner-Multi 3.9.3-r1 | `pearlhash` |
@@ -102,10 +106,10 @@ Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); Ri
 | [NEB](NEB) | [NEB.INVminer.innovlab.win.eu.2.3.0.11.json](NEB/NEB.INVminer.innovlab.win.eu.2.3.0.11.json) | NEB | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `neb` · `--coin neb --pool-failover-mode primary` |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.hk.2.1.4-r1.json) | NEB | HK · [InnovPool](https://neb.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `neb` |
 | [NEB](NEB) | [NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json](NEB/NEB.ForgeMiner.innovlab.win.eu.2.1.4-r1.json) | NEB | EU · [InnovPool](https://neb.innovpool.com/)（`fast` → 高防） | ForgeMiner 2.1.4-r1 | `neb` |
-| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.7-r1.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.7-r1.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/)（PF 池免费 0% 抽水，`stratum+ssl-login://`） | pfminer 2.4.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.7-r1.json](QUAN/QUAN.pfminer.kryptex.win.2.4.7-r1.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | pfminer 2.4.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.7-r1.json) | QUAN | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | pfminer 2.4.7-r1 | `quantus` |
-| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.eu.2.4.7-r1.json](QUAN/QUAN.pfminer.innovlab.win.eu.2.4.7-r1.json) | QUAN | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | pfminer 2.4.7-r1 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.pearlfortune.win.2.4.8.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.8.json) | QUAN | [Pearl Fortune](https://pearlfortune.org/)（PF 池免费 0% 抽水，`stratum+ssl-login://`） | pfminer 2.4.8 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.kryptex.win.2.4.8.json](QUAN/QUAN.pfminer.kryptex.win.2.4.8.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | pfminer 2.4.8 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.hk.2.4.8.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.8.json) | QUAN | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | pfminer 2.4.8 | `quantus` |
+| [QUAN](QUAN) | [QUAN.pfminer.innovlab.win.eu.2.4.8.json](QUAN/QUAN.pfminer.innovlab.win.eu.2.4.8.json) | QUAN | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | pfminer 2.4.8 | `quantus` |
 | [QUAN](QUAN) | [QUAN.INVminer.kryptex.win.2.3.0.11.json](QUAN/QUAN.INVminer.kryptex.win.2.3.0.11.json) | QUAN | [Kryptex](https://pool.kryptex.com/)（2% 抽水） | INVminer 2.3.0.11 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.hk.2.3.0.11.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.3.0.11.json) | QUAN | HK · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `quan` · `--coin quan` |
 | [QUAN](QUAN) | [QUAN.INVminer.innovlab.win.eu.2.3.0.11.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.3.0.11.json) | QUAN | EU · [InnovPool](https://innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `quan` · `--coin quan` |
@@ -133,6 +137,8 @@ Every sheet writes the worker in its wallet template (`%WAL%.%WORKER_NAME%`); Ri
 | [MCA](MCA) | [MCA.INVminer.innovlab.win.eu.2.3.0.11.json](MCA/MCA.INVminer.innovlab.win.eu.2.3.0.11.json) | MCA | EU · [InnovPool](https://mca.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `mca` · `--coin mca` |
 | [Z0](Z0) | [Z0.INVminer.innovlab.win.hk.2.3.0.11.json](Z0/Z0.INVminer.innovlab.win.hk.2.3.0.11.json) | Z0 | HK · [InnovPool](https://z0.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `z0` · `--coin z0` |
 | [Z0](Z0) | [Z0.INVminer.innovlab.win.eu.2.3.0.11.json](Z0/Z0.INVminer.innovlab.win.eu.2.3.0.11.json) | Z0 | EU · [InnovPool](https://z0.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `z0` · `--coin z0` |
+| [TRAI](TRAI) | [TRAI.INVminer.innovlab.win.hk.2.3.0.11.json](TRAI/TRAI.INVminer.innovlab.win.hk.2.3.0.11.json) | TRAI | HK · [InnovPool](https://trai.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `trai` · `--coin trai` |
+| [TRAI](TRAI) | [TRAI.INVminer.innovlab.win.eu.2.3.0.11.json](TRAI/TRAI.INVminer.innovlab.win.eu.2.3.0.11.json) | TRAI | EU · [InnovPool](https://trai.innovpool.com/)（`fast` → 高防） | INVminer 2.3.0.11 | `trai` · `--coin trai` |
 
 每张表都写明业务参数：`algo` 是矿工自己的算法名；以前由 RigeOS Win Client 或 R-脚本暗中补上的参数写在 `user_config` 里（例如 INVminer 的 `--coin quan`、`--pool-failover-mode primary`，与 Linux 飞行表一致）。`user_config` 里写了 R-脚本本来会生成的参数（币种或算法、矿池、账户、worker、口令、设备、故障切换）时，R-脚本就不再生成，每个参数只出现一次。RigeOS Win Client 0.1.68 及以上在应用前显示最终参数及每项来源；附加参数按 Windows 命令行规则分词，路径里的反斜杠会保留。
 
@@ -152,4 +158,4 @@ RigeOS Win Client 只运行带 RigeOS R-脚本的矿工封装包：
 - **PeakMiner**（[PeakMiner-rigeos-win](https://github.com/getrigeos/PeakMiner-rigeos-win-release/releases/latest)）：[PeakMiner](https://github.com/peakminer/peakminer/releases) 官方 Windows 发布包原样不改，加 RigeOS R-脚本封装。支持 `PEARL`（`PRL`）、`NEB`、`QUAN`、`NOID` 等币种，完整透传附加参数。
 - **ForgeMiner**（[ForgeMiner-rigeos-win](https://github.com/getrigeos/ForgeMiner-rigeos-win-release/releases/latest)）：[ForgeMiner](https://github.com/0xHashRaptor/ForgeMiner/releases) 官方 Windows 发布包（`forge.exe` + `neb-datasets.bin`）原样不改，加 RigeOS R-脚本封装。支持 `PROX`、`QUAN`、`PEARL`（`PRL`）、`NEB`、`NOID` 等币种，原生支持多域名逗号分隔 SSL 故障切换，完整透传附加参数。
 
-每张表都在钱包模板里写明 worker（`%WAL%.%WORKER_NAME%`），由 RigeOS 填入矿机名。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（`PEARL`、`PROX`、`NEB`、`QUAN`、`NOID`、`MCA` 或 `Z0`）的钱包。封装其他矿工请参考 [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk)。
+每张表都在钱包模板里写明 worker（`%WAL%.%WORKER_NAME%`），由 RigeOS 填入矿机名。也可以在 RigeOS 网页的飞行表页面点“从剪贴板导入”粘贴，再关联同币种（`PEARL`、`PROX`、`NEB`、`QUAN`、`NOID`、`MCA`、`Z0` 或 `TRAI`）的钱包。封装其他矿工请参考 [rigeos-win-miner-sdk](https://github.com/getrigeos/rigeos-win-miner-sdk)。
