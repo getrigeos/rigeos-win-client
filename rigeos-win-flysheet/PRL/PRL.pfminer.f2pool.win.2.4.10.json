@@ -1,5 +1,5 @@
 {
-  "name": "PRL.pfminer.f2pool.win.2.4.8",
+  "name": "PRL.pfminer.f2pool.win.2.4.10",
   "coin": "PEARL",
   "items": [
     {
@@ -9,8 +9,8 @@
       ],
       "miner_config": {
         "miner": "pfminer",
-        "software_version": "2.4.8",
-        "install_url": "https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.8/pfminer-rigeos-win-2.4.8.zip",
+        "software_version": "2.4.10",
+        "install_url": "https://github.com/getrigeos/pfminer-rigeos-win-release/releases/download/v2.4.10/pfminer-rigeos-win-2.4.10.zip",
         "cuda": true,
         "cpu": false,
         "opencl": false,

@@ -1,9 +1,9 @@
 # rigeos-win-flysheet (For RigeOS Win Client)
 
-> **IMPORTANT**: These Windows flight sheets are designed for **[RigeOS Win Client](https://github.com/getrigeos/rigeos-win-client/releases/latest)** (`v0.1.39+`, latest `v0.1.64`). They reference the official R-scripts wrapper package (`INVminer-rigeos-win-2.3.0.20.zip`) from [getrigeos/INVminer-rigeos-win-release](https://github.com/getrigeos/INVminer-rigeos-win-release/releases/tag/v2.3.0.20), which bundles the unmodified official Windows binaries.
+> **IMPORTANT**: These Windows flight sheets are designed for **[RigeOS Win Client](https://github.com/getrigeos/rigeos-win-client/releases/latest)** (`v0.1.39+`, latest `v0.1.72`). INVminer sheets reference `INVminer-rigeos-win-2.3.0.20.zip` ([getrigeos/INVminer-rigeos-win-release](https://github.com/getrigeos/INVminer-rigeos-win-release/releases/tag/v2.3.0.20)), and PFminer sheets reference `pfminer-rigeos-win-2.4.10.zip` ([getrigeos/pfminer-rigeos-win-release](https://github.com/getrigeos/pfminer-rigeos-win-release/releases/tag/v2.4.10)), both wrapping the unmodified official Windows binaries.
 >
 > - **Download RigeOS Win Client**: <https://github.com/getrigeos/rigeos-win-client/releases/latest>
-> - **Direct Installer (`.exe`)**: <https://github.com/getrigeos/rigeos-win-client/releases/download/rigeosclient-v0.1.64/RigeOS-Win-Client-Setup-0.1.64.exe>
+> - **Direct Installer (`.exe`)**: <https://github.com/getrigeos/rigeos-win-client/releases/download/rigeosclient-v0.1.72/RigeOS-Win-Client-Setup-0.1.72.exe>
 
 Each JSON file is a paste-ready flight sheet without a wallet. InnovPool / InnovLab sheets are separated by region (**HK** vs **EU**) and ordered with **low-latency `fast-*` TLS endpoints first, followed by DDoS-protected fallback endpoints**.
 
@@ -29,6 +29,21 @@ Each JSON file is a paste-ready flight sheet without a wallet. InnovPool / Innov
 | **QUAN** | EU (InnovPool) | [QUAN.INVminer.innovlab.win.eu.2.3.0.20.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.3.0.20.json) | `fast1-ru:23543` → `fast2-ru:23543` → `eu3:23543` |
 | **QUAN** | Kryptex | [QUAN.INVminer.kryptex.win.2.3.0.20.json](QUAN/QUAN.INVminer.kryptex.win.2.3.0.20.json) | `qtc.kryptex.network:8049` → `qtc-hk` → `qtc-eu` |
 
+### PFminer v2.4.10 Flight Sheets (TRAI / QUAN / PRL)
+
+| Coin | Region / Pool | Flight Sheet | Ordered TLS Pools (`fast` first → DDoS-protected fallback) |
+| --- | --- | --- | --- |
+| **TRAI** | HK (InnovPool) | [TRAI.pfminer.innovlab.win.hk.2.4.10.json](TRAI/TRAI.pfminer.innovlab.win.hk.2.4.10.json) | `fast-hk1:24243` → `fast-hk2:24243` → `hk:24243` |
+| **TRAI** | EU (InnovPool) | [TRAI.pfminer.innovlab.win.eu.2.4.10.json](TRAI/TRAI.pfminer.innovlab.win.eu.2.4.10.json) | `fast-eu1:24243` → `fast-eu2:24243` → `global:24243` |
+| **QUAN** | HK (InnovPool) | [QUAN.pfminer.innovlab.win.hk.2.4.10.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.10.json) | `fast-hk1:23543` → `fast-hk2:23543` → `hk:23543` |
+| **QUAN** | EU (InnovPool) | [QUAN.pfminer.innovlab.win.eu.2.4.10.json](QUAN/QUAN.pfminer.innovlab.win.eu.2.4.10.json) | `fast1-ru:23543` → `fast2-ru:23543` → `eu3:23543` |
+| **QUAN** | PF Pool (0% fee) | [QUAN.pfminer.pearlfortune.win.2.4.10.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.10.json) | `quantus.pearlfortune.org:7000` (`stratum+ssl-login://`) |
+| **QUAN** | Kryptex | [QUAN.pfminer.kryptex.win.2.4.10.json](QUAN/QUAN.pfminer.kryptex.win.2.4.10.json) | `qtc.kryptex.network:8049` → `qtc-hk` → `qtc-eu` |
+| **PRL** | PF Pool (0% fee) | [PRL.pfminer.pearlfortune.win.2.4.10.json](PRL/PRL.pfminer.pearlfortune.win.2.4.10.json) | `global.pearlfortune.org:443` → `jp.pearlfortune.org:443` |
+| **PRL** | Kryptex | [PRL.pfminer.kryptex.win.2.4.10.json](PRL/PRL.pfminer.kryptex.win.2.4.10.json) | `prl.kryptex.network:8048` → `prl-hk` → `prl-eu` |
+| **PRL** | Peryn | [PRL.pfminer.peryn.win.2.4.10.json](PRL/PRL.pfminer.peryn.win.2.4.10.json) | `pool.peryn.ai:3443` → `hk.pool.peryn.ai:3443` → `us.pool.peryn.ai:3443` |
+| **PRL** | f2pool | [PRL.pfminer.f2pool.win.2.4.10.json](PRL/PRL.pfminer.f2pool.win.2.4.10.json) | `pearl.f2pool.com:5500` |
+
 ## Usage with RigeOS Win Client
 
 1. Install and open **[RigeOS Win Client](https://github.com/getrigeos/rigeos-win-client/releases/latest)**.
@@ -42,10 +57,10 @@ For HiveOS / Linux rigs, see [hiveos-flysheet](../hiveos-flysheet/README.md).
 
 ## 中文说明（需配合 RigeOS Win Client 使用）
 
-> **重要提示**：本目录下的 Windows 飞行表需配合 **[RigeOS Win Client](https://github.com/getrigeos/rigeos-win-client/releases/latest)**（`v0.1.39+`，最新版 `v0.1.64`）使用。飞行表中的 `install_url` 指向 [getrigeos/INVminer-rigeos-win-release](https://github.com/getrigeos/INVminer-rigeos-win-release/releases/tag/v2.3.0.20) 封装包（官方 Windows 二进制原样不改）。
+> **重要提示**：本目录下的 Windows 飞行表需配合 **[RigeOS Win Client](https://github.com/getrigeos/rigeos-win-client/releases/latest)**（`v0.1.39+`，最新版 `v0.1.72`）使用。INVminer 飞行表指向 `INVminer-rigeos-win-2.3.0.20.zip`（[getrigeos/INVminer-rigeos-win-release](https://github.com/getrigeos/INVminer-rigeos-win-release/releases/tag/v2.3.0.20)），PFminer 飞行表指向 `pfminer-rigeos-win-2.4.10.zip`（[getrigeos/pfminer-rigeos-win-release](https://github.com/getrigeos/pfminer-rigeos-win-release/releases/tag/v2.4.10)），两者均原样封装官方 Windows 二进制。
 >
 > - **下载 RigeOS Win Client**：<https://github.com/getrigeos/rigeos-win-client/releases/latest>
-> - **安装包直链（`.exe`）**：<https://github.com/getrigeos/rigeos-win-client/releases/download/rigeosclient-v0.1.64/RigeOS-Win-Client-Setup-0.1.64.exe>
+> - **安装包直链（`.exe`）**：<https://github.com/getrigeos/rigeos-win-client/releases/download/rigeosclient-v0.1.72/RigeOS-Win-Client-Setup-0.1.72.exe>
 
 每个 JSON 均为不含钱包的可粘贴飞行表。InnovPool / InnovLab 矿池按区域分为 **HK（亚洲）** 与 **EU（欧洲/俄区）**，均按 **`fast` 节点在前、高防节点在后** 排序，且全程走 TLS（InnovPool / InnovLab 矿池自动认证 **0% 抽水**）。
 
@@ -70,6 +85,21 @@ For HiveOS / Linux rigs, see [hiveos-flysheet](../hiveos-flysheet/README.md).
 | **QUAN** | HK（InnovPool） | [QUAN.INVminer.innovlab.win.hk.2.3.0.20.json](QUAN/QUAN.INVminer.innovlab.win.hk.2.3.0.20.json) | `fast-hk1:23543` → `fast-hk2:23543` → `hk:23543` |
 | **QUAN** | EU（InnovPool） | [QUAN.INVminer.innovlab.win.eu.2.3.0.20.json](QUAN/QUAN.INVminer.innovlab.win.eu.2.3.0.20.json) | `fast1-ru:23543` → `fast2-ru:23543` → `eu3:23543` |
 | **QUAN** | Kryptex | [QUAN.INVminer.kryptex.win.2.3.0.20.json](QUAN/QUAN.INVminer.kryptex.win.2.3.0.20.json) | `qtc.kryptex.network:8049` → `qtc-hk` → `qtc-eu` |
+
+### PFminer v2.4.10 飞行表（TRAI / QUAN / PRL）
+
+| 币种 | 区域 / 矿池 | 飞行表文件 | 有序 TLS 矿池列表（`fast` 在前 → 高防兜底） |
+| --- | --- | --- | --- |
+| **TRAI** | HK（InnovPool） | [TRAI.pfminer.innovlab.win.hk.2.4.10.json](TRAI/TRAI.pfminer.innovlab.win.hk.2.4.10.json) | `fast-hk1:24243` → `fast-hk2:24243` → `hk:24243` |
+| **TRAI** | EU（InnovPool） | [TRAI.pfminer.innovlab.win.eu.2.4.10.json](TRAI/TRAI.pfminer.innovlab.win.eu.2.4.10.json) | `fast-eu1:24243` → `fast-eu2:24243` → `global:24243` |
+| **QUAN** | HK（InnovPool） | [QUAN.pfminer.innovlab.win.hk.2.4.10.json](QUAN/QUAN.pfminer.innovlab.win.hk.2.4.10.json) | `fast-hk1:23543` → `fast-hk2:23543` → `hk:23543` |
+| **QUAN** | EU（InnovPool） | [QUAN.pfminer.innovlab.win.eu.2.4.10.json](QUAN/QUAN.pfminer.innovlab.win.eu.2.4.10.json) | `fast1-ru:23543` → `fast2-ru:23543` → `eu3:23543` |
+| **QUAN** | PF 池（0% 抽水） | [QUAN.pfminer.pearlfortune.win.2.4.10.json](QUAN/QUAN.pfminer.pearlfortune.win.2.4.10.json) | `quantus.pearlfortune.org:7000`（`stratum+ssl-login://`） |
+| **QUAN** | Kryptex | [QUAN.pfminer.kryptex.win.2.4.10.json](QUAN/QUAN.pfminer.kryptex.win.2.4.10.json) | `qtc.kryptex.network:8049` → `qtc-hk` → `qtc-eu` |
+| **PRL** | PF 池（0% 抽水） | [PRL.pfminer.pearlfortune.win.2.4.10.json](PRL/PRL.pfminer.pearlfortune.win.2.4.10.json) | `global.pearlfortune.org:443` → `jp.pearlfortune.org:443` |
+| **PRL** | Kryptex | [PRL.pfminer.kryptex.win.2.4.10.json](PRL/PRL.pfminer.kryptex.win.2.4.10.json) | `prl.kryptex.network:8048` → `prl-hk` → `prl-eu` |
+| **PRL** | Peryn | [PRL.pfminer.peryn.win.2.4.10.json](PRL/PRL.pfminer.peryn.win.2.4.10.json) | `pool.peryn.ai:3443` → `hk.pool.peryn.ai:3443` → `us.pool.peryn.ai:3443` |
+| **PRL** | f2pool | [PRL.pfminer.f2pool.win.2.4.10.json](PRL/PRL.pfminer.f2pool.win.2.4.10.json) | `pearl.f2pool.com:5500` |
 
 ### 配合 RigeOS Win Client 使用步骤
 
