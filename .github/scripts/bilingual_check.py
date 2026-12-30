@@ -3,7 +3,10 @@ whole Chinese text below it (user rule 2026-12-02).
 
     python packaging/windows/release_gates/bilingual_gate.py <file.md> ...   # README files and release notes
 
-Any finding blocks publishing. Lines are English prose (Latin words, no Chinese), Chinese (any Han character) or
+Any finding blocks publishing. Region words are banned anywhere in the text (owner rule 2026-12-31: no region words in
+any public release note or user-visible text), whatever the language, case-insensitive (REGION_WORDS).
+
+Lines are English prose (Latin words, no Chinese), Chinese (any Han character) or
 neutral (blank, code, links, hashes, separators, table rows without Chinese). Every English line must come before
 the first Chinese line, and both parts must be present.
 """
@@ -15,6 +18,9 @@ HAN = re.compile(r'[㐀-䶿一-鿿豈-﫿]')
 WORD = re.compile(r'[A-Za-z]{2,}')
 CODE_SPAN = re.compile(r'`[^`]*`')
 LINK_TARGET = re.compile(r'\]\([^)]*\)|<https?://[^>]*>|https?://\S+')
+# Owner rule 2026-12-31: public release notes and user-visible text carry no region words (any language).
+REGION_WORDS = re.compile(r'中国|内地|大陆|国内|海外|境外|境内|加速|mainland|china|chinese|overseas|abroad|domestic'
+                          r'|accelerat|китай|материк|зарубеж|ускор', re.IGNORECASE)
 
 
 def classify(line, in_code):
@@ -30,8 +36,16 @@ def classify(line, in_code):
     return 'en' if len(WORD.findall(prose)) >= 3 else None
 
 
+def region_findings(text, where):
+    found = []
+    for number, line in enumerate(text.splitlines(), 1):
+        for match in REGION_WORDS.finditer(line):
+            found.append('%s:%d banned region word %r: %s' % (where, number, match.group(0), line.strip()[:80]))
+    return found
+
+
 def findings(text, where):
-    found, seen_zh, in_code = [], None, False
+    found, seen_zh, in_code = region_findings(text, where), None, False
     en_words = han = 0
     en_prose = False  # English beyond headings: a title alone is not the English part.
     for number, line in enumerate(text.splitlines(), 1):
